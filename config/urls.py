@@ -29,6 +29,7 @@ urlpatterns = [
         SpectacularSwaggerView.as_view(url_name="schema"),
         name="swagger-ui",
     ),
+    # THe simple HTML web page with the add-assignment from 
+    path("", include("assignments.web_urls")),
 ]
-
 
